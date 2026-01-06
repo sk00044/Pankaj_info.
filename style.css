@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* Welcome */
+#welcome {
+  position: fixed;
+  inset: 0;
+  background: black;
+  color: red;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+/* Hide */
+.hidden {
+  display: none;
+}
+
+/* Main */
+#main {
+  padding-top: 20px;
+}
+
+/* Profile */
+#profile {
+  width: 200px;
+  border-radius: 10px;
+  margin: auto;
+  display: block;
+}
+
+/* Name */
+h1 {
+  color: blue;
+  margin-top: 15px;
+}
+
+/* Info */
+.info {
+  margin-top: 5px;
+}
+
+/* Boxes */
+.box {
+  width: 80%;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.insta {
+  background: green;
+  color: red;
+}
+
+.video {
+  background: green;
+  color: purple;
+}
+
+/* Video */
+#favVideo {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: none;
+}
